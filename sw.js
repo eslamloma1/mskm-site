@@ -3,7 +3,7 @@
    تثبيت التطبيق (beforeinstallprompt) أصلًا — من غيره الزر مستحيل
    يثبّت مهما اتضغط. الكاش هنا خفيف: الصفحة من الشبكة الأول، والصور
    والأصول الثابتة من الكاش عشان التطبيق يفتح بسرعة. */
-var CACHE = "mskm-v5-6";
+var CACHE = "mskm-v5-7";
 var CORE = ["./", "./index.html"];
 
 self.addEventListener("install", function (e) {
