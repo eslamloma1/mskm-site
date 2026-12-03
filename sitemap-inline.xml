@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  خريطة موقع MSKM — موقع التسويق العقاري.
+  الموقع صفحة واحدة، فكل إعلان وكل منطقة لهم رابط نظيف داخل الصفحة
+  (#listing-<id> لكل إعلان، #area-<slug> لكل منطقة).
+  ملحوظة للنشر على الدومين النهائي: محركات البحث تطلب روابط مطلقة في
+  <loc> — عند نشر الموقع على دومينه النهائي تُستبدل بداية كل رابط
+  "./" بعنوان الموقع الكامل (مثال: https://example.com/).
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>./</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <!-- المناطق -->
+  <url><loc>./#area-south-academy</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>./#area-banafseg-villas</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>./#area-banafseg-apts</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>./#area-yasmin-villas</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>./#area-narges-villas</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>./#area-narges-apts</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>./#area-district1</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-district2</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-dar-andalus</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-dar-qaranfil</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-district5</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-newcairo</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-nac</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-northcoast</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-madinaty</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-zayed</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>./#area-october</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <!-- الإعلانات المتاحة (المباع مستبعد — لا يظهر على الموقع) -->
+  <url><loc>./#listing-11</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-12</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-13</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-14</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-15</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-16</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-17</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-18</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-19</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-20</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-21</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-22</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-23</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-1</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-2</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-4</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-5</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-6</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-8</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-9</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>./#listing-10</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <!-- أقسام الصفحة -->
+  <url><loc>./#videos</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>./#blog</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>./#calculator</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>./#sell</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>./#contact</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+</urlset>

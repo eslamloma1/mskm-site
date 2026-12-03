@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mskm-real-estate.netlify.app/sitemap.xml
