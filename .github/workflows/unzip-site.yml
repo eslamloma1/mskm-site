@@ -1,0 +1,43 @@
+name: Unzip site
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip site files to repository root
+        run: |
+          set -e
+          ls -la
+          unzip -l mskm-deploy-v5-6.zip | head -n 100
+          rm -rf _unzipped
+          mkdir _unzipped
+          unzip -o mskm-deploy-v5-6.zip -d _unzipped
+          echo "--- extracted top level ---"
+          ls -la _unzipped
+          if [ -f "_unzipped/index.html" ]; then
+            cp -a _unzipped/. .
+          else
+            top_count=$(find _unzipped -mindepth 1 -maxdepth 1 | wc -l)
+            top_first=$(find _unzipped -mindepth 1 -maxdepth 1 | head -n 1)
+            if [ "$top_count" -eq 1 ] && [ -d "$top_first" ]; then
+              cp -a "$top_first"/. .
+            else
+              cp -a _unzipped/. .
+            fi
+          fi
+          rm -rf _unzipped mskm-deploy-v5-6.zip
+          echo "--- repository root after unzip ---"
+          ls -la
+          test -f index.html
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git diff --cached --quiet && echo "No changes to commit" || git commit -m "Extract MSKM site files from ZIP"
+          git push
